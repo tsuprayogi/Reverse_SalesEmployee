@@ -1,0 +1,11 @@
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\bin\Debug\ReverseFroms.exe.config
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\bin\Debug\ReverseFroms.exe
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\bin\Debug\ReverseFroms.pdb
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\obj\Debug\ReverseFroms.csprojAssemblyReference.cache
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\obj\Debug\ReverseFroms.Properties.Resources.resources
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\obj\Debug\ReverseFroms.csproj.GenerateResource.cache
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\obj\Debug\ReverseFroms.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\obj\Debug\ReverseFroms.csproj.CopyComplete
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\obj\Debug\ReverseFroms.exe
+C:\Users\Lenovo\Source\Repos\ReverseFroms\ReverseFroms\obj\Debug\ReverseFroms.pdb
