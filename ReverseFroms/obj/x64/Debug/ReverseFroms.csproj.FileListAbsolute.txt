@@ -1,0 +1,12 @@
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\bin\x64\Debug\ReverseFroms.exe.config
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\bin\x64\Debug\ReverseFroms.exe
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\bin\x64\Debug\ReverseFroms.pdb
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\ReverseFroms.csprojAssemblyReference.cache
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\Interop.SAPbobsCOM.dll
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\Interop.SAPbouiCOM.dll
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\ReverseFroms.csproj.ResolveComReference.cache
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\ReverseFroms.Properties.Resources.resources
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\ReverseFroms.csproj.GenerateResource.cache
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\ReverseFroms.csproj.CoreCompileInputs.cache
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\ReverseFroms.exe
+D:\Repos\EX\Reverse_Marketing_Form\ReverseFroms\obj\x64\Debug\ReverseFroms.pdb

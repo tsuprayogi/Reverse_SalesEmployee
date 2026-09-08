@@ -11,6 +11,7 @@ namespace ReverseFroms
         {
             public string TableName { get; set; }
             public string EmployeeField { get; set; }
+            public string TypePOField { get; set; }
         }
 
         public static int GetSalesCode(string salesName)
@@ -40,9 +41,6 @@ namespace ReverseFroms
 
             return slpCode;
         }
-
-
-
 
         public static readonly Dictionary<string, MarketingDocumentInfo> MarketingTables =
         new Dictionary<string, MarketingDocumentInfo>()
@@ -78,37 +76,53 @@ namespace ReverseFroms
                 EmployeeField = "U_T2_Sales_Employee"
             }},
 
+            { "234234567", new MarketingDocumentInfo {
+                TableName = "ORRR",
+                EmployeeField = "U_T2_Sales_Employee"
+            }},
 
 
             // Purchasing
             { "142", new MarketingDocumentInfo {
                 TableName = "OPOR",
-                EmployeeField = "U_T2_Buyer"
+                EmployeeField = "U_T2_Buyer",
+                TypePOField = "U_T2_TypePO"
             }},
 
             { "143", new MarketingDocumentInfo {
                 TableName = "OPDN",
-                EmployeeField = "U_T2_Buyer"
+                EmployeeField = "U_T2_Buyer",
+                TypePOField = "U_T2_TypePO"
             }},
 
             { "141", new MarketingDocumentInfo {
                 TableName = "OPCH",
-                EmployeeField = "U_T2_Buyer"
+                EmployeeField = "U_T2_Buyer",
+                TypePOField = "U_T2_TypePO"
             }},
 
             { "182", new MarketingDocumentInfo {
                 TableName = "ORPD",
-                EmployeeField = "U_T2_Buyer"
+                EmployeeField = "U_T2_Buyer",
+                TypePOField = "U_T2_TypePO"
             }},
 
             { "65301", new MarketingDocumentInfo {
                 TableName = "ODPO",
-                EmployeeField = "U_T2_Buyer"
+                EmployeeField = "U_T2_Buyer",
+                TypePOField = "U_T2_TypePO"
+            }},
+
+            { "234234568", new MarketingDocumentInfo {
+                TableName = "OPRR",
+                EmployeeField = "U_T2_Buyer",
+                TypePOField = "U_T2_TypePO"
             }},
 
             { "181", new MarketingDocumentInfo {
                 TableName = "ORPC",
-                EmployeeField = "U_T2_Buyer"
+                EmployeeField = "U_T2_Buyer",
+                TypePOField = "U_T2_TypePO"
             }}
           };
     }
